@@ -1,6 +1,6 @@
 # Feature List
 1. Products
-- Organized by day
+  *  test
 - Profile Page
 - Product Discussion
 - Search (Users or Products)
