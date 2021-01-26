@@ -1,7 +1,7 @@
 # Feature List
 ## 1. Products
   *  Retrieve/display list of 10 most recent products that were posted that day 
-  ** Test
+       * Test
 ## 2. Profile Page
 ## 3. Product Discussion
 ## 4. Search (Users or Products)
