@@ -19,3 +19,5 @@
   * What kind of authentication should we use? 
     * Bcrypt
 ### Acceptance Criteria 
+ 1. Hasdfasdf
+ 2. asdf
