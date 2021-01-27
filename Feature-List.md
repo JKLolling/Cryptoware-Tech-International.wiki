@@ -22,8 +22,7 @@
   * Search Products
   * Hit enter and user is redirected to a list of apps containing their search phrase
   * Alternatively, a user can click on a result in the drop search results and be redirected to that product page
-## 5. Bonus: Collections
-## 6. Bonus: Upvotes and Tags
+## 5. Bonus: Upvotes and Tags
   * Sort products by popularity
   * Have separate containers for 'Most Popular this Month' and 'Most Popular this Week'
-## 7. Bonus: Dark Theme
+## 6. Bonus: Dark Theme
