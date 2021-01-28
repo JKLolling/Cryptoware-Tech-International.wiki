@@ -19,21 +19,21 @@
   * What kind of authentication should we use? 
     * Bcrypt
 ### Acceptance Criteria 
-1.   1 Given that I am a logged out user
-     * When I am on the / route
-1.       * Then there will be a nav bar at the top with a button for signing up and button for logging in
-1.     * When I click on the login button
-1.       * Then a form will pop up asking the user to enter their email and password
-1.     * When I enter the wrong email  
-1.       * Then I get an error message 'Invalid Login'
-1.     * When I enter the wrong password
-1.       * Then I get an error message 'Invalid Login'
-1.     * When I enter the right password and email
-1.       * Then I am redirected to /home
-1.     * When I try to post a comment on a product
-1.       * Then a form will pop up asking the user to enter their email and password
-1.   2 Given that I am a logged in user
-1.     * When I refresh any page I will stay logged in
+ 1 Given that I am a logged out user
+  * When I am on the / route
+    * Then there will be a nav bar at the top with a button for signing up and button for logging in
+   * When I click on the login button
+       * Then a form will pop up asking the user to enter their email and password
+    * When I enter the wrong email  
+      * Then I get an error message 'Invalid Login'
+    * When I enter the wrong password
+      * Then I get an error message 'Invalid Login'
+     * When I enter the right password and email
+     * Then I am redirected to /home
+    * When I try to post a comment on a product
+      * Then a form will pop up asking the user to enter their email and password
+   2 Given that I am a logged in user
+    * When I refresh any page I will stay logged in
 
 ## Signup
   As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access Cryptoware Tech International
