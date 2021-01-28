@@ -26,3 +26,4 @@
   * Sort products by popularity
   * Have separate containers for 'Most Popular this Month' and 'Most Popular this Week'
 ## 6. Bonus: Dark Theme
+## 7. Bonus: Helper widget 
