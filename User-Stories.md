@@ -88,11 +88,33 @@
       * Then the search bar will lose focus and I will no longer be able to type into it unless I click on it again
     * When my search for a phrase/word that no product contains
       * Then I will see no products, only the message 'Bummer! No results.'
-    
- 
 
-
-
+##Questions*Do users need to be logged in to comment?*Users will need to have an account to post a comment under a post. 
+  *If a user leaves a comment, are they able to edit the comment?
+    *Users will be able to edit their comments. 
+  *If a user leaves a comment, are they able to delete the comment?
+    *Users will be able to delete their comments. 
+  *Bonus: Are users able to upvote the comment/post
+    *Users will be able to upvote the Post as well as other users comments. 
+  *Bonus: Will the users be able to reply to other comments?
+    *Users will be able to respond other comments and it will appear underneath and indented to parent comment. 
+  *If you click on a username, what happens? 
+    *You will be redirected to the User Profile page. 
+  *Will Post creator be able to edit the post?
+    *Post creator will be able to edit their posts. 
+  *Will the post maker be able to add tags to posts?
+    *The Post Creator will be able to add tags to the Post when creating it.
+#Acceptance Criteria
+  *Given that a user is not logged into an account
+    *Then the user will not be able to upvote or comment on the post.
+  *Given that a user is logged into an account
+    *They will be able to upvote and comment on the post.
+  *When a user creates a comment on a post
+    *They will be able to edit and delete their comment.
+  *When a user clicks on a username
+    *They will be redirect to that user’s profile page.
+  *When a post creator creates the post
+    *They will be able to edit and delete the post. They will also be able to add tags to the post.
 
 
 
