@@ -1,5 +1,5 @@
 ## Login 
-  As an unauthorized user, I want to be able to login in to my personal account via a form so that I can see all my account details. 
+  As an unauthorized user, I want to be able to login into my personal account via a form so that I can see all my account details. 
 ### Questions
   * Is the user signing up with an email or a username? 
     * They should use an email
@@ -12,7 +12,7 @@
   * What happens if they do not have an account? 
     * They get a vague error message 'Invalid Login Credentials'
     * NOTE: there will be a button on the login page that encourages users to sign up for an account
-  * What happens if they fail to login more than 5 times? 
+  * What happens if they fail to log in more than 5 times? 
     * This will be a future concern for a future time
   * What happens if they don't want to enter their personal information? 
     * Have guest login/entry 
@@ -21,7 +21,7 @@
 ### Acceptance Criteria 
  1 Given that I am a logged out user
   * When I am on the / route
-    * Then there will be a nav bar at the top with a button for signing up and button for logging in
+    * Then there will be a nav bar at the top with a button for signing up and a button for logging in
    * When I click on the login button
        * Then a form will pop up asking the user to enter their email and password
     * When I enter the wrong email  
@@ -32,7 +32,7 @@
      * Then I am redirected to /home
     * When I try to post a comment on a product
       * Then a form will pop up asking the user to enter their email and password
-   2 Given that I am a logged in user
+   2 Given that I am a logged-in user
     * When I refresh any page I will stay logged in
 
 ## Signup
@@ -55,13 +55,13 @@
 ### Acceptance 
   1. Given that I am a user who has not signed up yet
     * When I am on the / route
-      * Then there will be a nav bar at the top with a button for signing up and button for logging in
-    * When I click on the sign up button
+      * Then there will be a nav bar at the top with a button for signing up and a button for logging in
+    * When I click on the signup button
       * Then a form will pop up with a field for email and a field for password
     * When I fill out the email form with an email that already exists
       * Then I am alerted that the account already exists and encouraged to sign in
     * When I fill out a form with a weak password
-      * Then a message pops up telling me to use numbers, characters and digits
+      * Then a message pops up telling me to use numbers, characters, and digits
     * When I fill out the form and the passwords do not match
       * Then I am prompted to match the passwords
 
@@ -79,7 +79,7 @@
   * Where will the search bar be?
     * The search bar will be on the nav bar at the top
 ### Acceptance Criteria
-  * Given that I am user on the products page
+  * Given that I am a user on the products page
     * When I want to find a specific product
       * Then there will be a nav bar at the top with a search bar
     * When I enter text into the search bar
@@ -96,13 +96,13 @@
   * If a user leaves a comment, are they able to delete the comment?
     * Users will be able to delete their comments. 
   * Bonus: Are users able to upvote the comment/post
-    * Users will be able to upvote the Post as well as other users comments. 
+    * Users will be able to upvote the Post as well as other users' comments. 
   * Bonus: Will the users be able to reply to other comments?
-    * Users will be able to respond other comments and it will appear underneath and indented to parent comment. 
+    * Users will be able to respond to other comments and it will appear underneath and indented to parent comment. 
   * If you click on a username, what happens? 
     * You will be redirected to the User Profile page. 
-  * Will Post creator be able to edit the post?
-    * Post creator will be able to edit their posts. 
+  * Will the Post creator be able to edit the post?
+    * Post creators will be able to edit their posts. 
   * Will the post maker be able to add tags to posts?
     * The Post Creator will be able to add tags to the Post when creating it.
 ## Acceptance Criteria
@@ -113,13 +113,32 @@
   * When a user creates a comment on a post
     * They will be able to edit and delete their comment.
   * When a user clicks on a username
-    * They will be redirect to that user’s profile page.
+    * They will be redirected to that user’s profile page.
   * When a post creator creates the post
     * They will be able to edit and delete the post. They will also be able to add tags to the post.
 
 
 
-
+# Profile 
+  * As a user I want to be able to view my profile and access it, also I want to be able to edit 
+## Questions
+  * will they have a profile picture of them
+     * no but they have emoji 
+  * will we show the name of the user 
+    * yes the name or the username 
+  * will we show the full info of the user 
+    * his email and  username only 
+  * will they be able to edit info 
+    * yes user can change the name or the email
+  * will they be able to sign out
+    * yes we can have a button for logging out
+## Acceptance Criteria
+ 1. Given that the user is signed in to his profile 
+       * User has an input to enter his name or nickname for the profile 
+       * User can edit his/her name and email
+       * User can sign out 
+       * User is able to sign out 
+       	
 
 
 
