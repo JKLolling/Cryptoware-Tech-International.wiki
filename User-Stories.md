@@ -104,7 +104,7 @@
     *Post creator will be able to edit their posts. 
   *Will the post maker be able to add tags to posts?
     *The Post Creator will be able to add tags to the Post when creating it.
-#Acceptance Criteria
+##Acceptance Criteria
   *Given that a user is not logged into an account
     *Then the user will not be able to upvote or comment on the post.
   *Given that a user is logged into an account
