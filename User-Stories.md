@@ -89,10 +89,11 @@
     * When my search for a phrase/word that no product contains
       * Then I will see no products, only the message 'Bummer! No results.'
 
-##Questions*Do users need to be logged in to comment?*Users will need to have an account to post a comment under a post. 
-  *If a user leaves a comment, are they able to edit the comment?
-    *Users will be able to edit their comments. 
-  *If a user leaves a comment, are they able to delete the comment?
+## Questions
+* Do users need to be logged in to comment?*Users will need to have an account to post a comment under a post. 
+  * If a user leaves a comment, are they able to edit the comment?
+    * Users will be able to edit their comments. 
+  * If a user leaves a comment, are they able to delete the comment?
     *Users will be able to delete their comments. 
   *Bonus: Are users able to upvote the comment/post
     *Users will be able to upvote the Post as well as other users comments. 
