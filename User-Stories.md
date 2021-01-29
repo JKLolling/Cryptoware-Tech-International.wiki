@@ -88,7 +88,8 @@
       * Then the search bar will lose focus and I will no longer be able to type into it unless I click on it again
     * When my search for a phrase/word that no product contains
       * Then I will see no products, only the message 'Bummer! No results.'
-
+# Products Page
+  As a user, I want to be able to read information about the posts and leave comments on the post. 
 ## Questions
 * Do users need to be logged in to comment?*Users will need to have an account to post a comment under a post. 
   * If a user leaves a comment, are they able to edit the comment?
@@ -107,7 +108,7 @@
     * The Post Creator will be able to add tags to the Post when creating it.
 ## Acceptance Criteria
   * Given that a user is not logged into an account
-    * Then the user will not be able to upvote or comment on the post.
+    * Then the user will not be able to upvote or comment on the post and will be redirected to a sign up route.
   * Given that a user is logged into an account
     * They will be able to upvote and comment on the post.
   * When a user creates a comment on a post
@@ -116,6 +117,7 @@
     * They will be redirected to that user’s profile page.
   * When a post creator creates the post
     * They will be able to edit and delete the post. They will also be able to add tags to the post.
+
 
 
 
