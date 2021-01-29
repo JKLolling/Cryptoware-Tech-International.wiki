@@ -13,17 +13,25 @@
 
 ## 3. Product Discussion (Individual Page?) 
   * Displays who made it
+  * Short description of the produce
   * Users can comment
-  * Users can download
   * The page shows 9 pictures that demo the app
+  * BONUS: How many people like it
+  * BONUS: what are it's tags
 
 ## 4. Search (Users or Products)
   * BONUS: Users list (similar to products list)
   * Search Products
-  * Hit enter and user is redirected to a list of apps containing their search phrase
-  * Alternatively, a user can click on a result in the drop search results and be redirected to that product page
+  * Live load the search page
+
+## 5. Login page
+  * Users can login
+
+## 6. Sign up
+  * Users can sign up
+
 ## 5. Bonus: Upvotes and Tags
   * Sort products by popularity
   * Have separate containers for 'Most Popular this Month' and 'Most Popular this Week'
-## 6. Bonus: Dark Theme
-## 7. Bonus: Helper widget 
+## 8. Bonus: Dark Theme
+## 9. Bonus: Helper widget 
