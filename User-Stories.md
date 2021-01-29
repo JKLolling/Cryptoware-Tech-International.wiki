@@ -42,7 +42,7 @@
     * The user will enter an email
   * Will we confirm their password?
     * Yes we will
-  * Should we include other fields to singup?
+  * Should we include other fields to signup?
     * No, just email and password
   * Should the emails be unique?
     * Yes
@@ -56,10 +56,14 @@
   1. Given that I am a user who has not signed up yet
     * When I am on the / route
       * Then there will be a nav bar at the top with a button for signing up and button for logging in
-    * When I click on the sing up button
+    * When I click on the sign up button
       * Then a form will pop up with a field for email and a field for password
     * When I fill out the email form with an email that already exists
       * Then I am alerted that the account already exists and encouraged to sign in
+    * When I fill out a form with a weak password
+      * Then a message pops up telling me to use numbers, characters and digits
+    * When I fill out the form and the passwords do not match
+      * Then I am prompted to match the passwords
 
 ## Search
   As a user, I want to be able to search for products so that I can find tech that relates to my interests and needs.
