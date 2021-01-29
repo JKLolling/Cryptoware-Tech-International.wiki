@@ -60,7 +60,30 @@
       * Then a form will pop up with a field for email and a field for password
     * When I fill out the email form with an email that already exists
       * Then I am alerted that the account already exists and encouraged to sign in
-    * 
+
+## Search
+  As a user, I want to be able to search for products so that I can find tech that relates to my interests and needs.
+### Questions
+  * Will the user be able to search for other users?
+    * As a bonus feature, if there is time, yes
+  * Will the user be redirected when they search?
+    * NO! The page will live load results as they type. When they hit enter, the search bar will just stop being in focus
+  * Will the search return products that match the search exactly, or will products with the search term as a substring also be returned?
+    * Products with the query as a substring will also be returned
+  * What happens if there are no results for their search?
+    * The user will be presented with a message saying 'Bummer! No results'
+  * Where will the search bar be?
+    * The search bar will be on the nav bar at the top
+### Acceptance Criteria
+  * Given that I am user on the products page
+    * When I want to find a specific product
+      * Then there will be a nav bar at the top with a search bar
+    * When I enter text into the search bar
+      * Then products that contain that text anywhere in their name will be live loaded onto the page, replacing the usual list of products that are ordered by the time they were posted
+    * When I hit enter
+      * Then the search bar will lose focus and I will no longer be able to type into it unless I click on it again
+    * When my search for a phrase/word that no product contains
+      * Then I will see no products, only the message 'Bummer! No results.'
     
  
 
