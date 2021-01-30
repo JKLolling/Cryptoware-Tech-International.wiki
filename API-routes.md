@@ -8,3 +8,13 @@ Resources:
 
 ## Users
 ## Products
+
+## Adding comments 
+## Editing  comments
+## Liking comments 
+## Deleting comments
+
+## Deleting products 
+## Liking products
+ 
+## Search bar  
