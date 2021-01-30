@@ -8,5 +8,8 @@ Resources:
 
  
 ### Adding comments post-> /api/home/comments 
-### Search bar  api/home/search
+
+------|------
+
+### Search bar GET-> api/home/search
 ### Liking products -bouns- api/home/upvote
