@@ -6,8 +6,8 @@ Resources:
  * Users 
  * Products
 
-## Users
-## Products
+## Users  method: get /api/users
+## Products 
 
 ## Adding comments 
 ## Editing  comments
