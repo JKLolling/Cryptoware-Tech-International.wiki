@@ -6,15 +6,7 @@ Resources:
  * Users 
  * Products
 
-## Users  method: get /api/users
-## Products 
-
-## Adding comments 
-## Editing  comments
-## Liking comments 
-## Deleting comments
-
-## Deleting products 
-## Liking products
  
-## Search bar  
+### Adding comments post-> /api/home/comments 
+### Search bar  api/home/search
+### Liking products -bouns- api/home/upvote
