@@ -1,6 +1,6 @@
 User facing routes
 
-## `/products`
+## `/`
   The home page and the landing zone
 
 ## `/login`
