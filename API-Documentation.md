@@ -18,7 +18,12 @@ Endpoints for the `Comments` resource:
 ### Adding a Comment
 Adds a comment to a product 
    
-`POST /api/products/:id/comments`  
+`POST /api/products/:id/comments`    
+  
+Path Parameters 
+| Parameter | Type | Description                                        | Notes    |
+|-----------|------|----------------------------------------------------|----------|
+| `id`      | `id` | `id` of the product that the comment will go under | required |
   
 Body Parameters
 | Parameter   | Type               | Description                                 | Notes    |
@@ -32,18 +37,29 @@ Retrieves all the comments for a specific product
   
 Path Parameters
 
-| Parameter | Type | Description                 | Notes    |
-|-----------|------|-----------------------------|----------|
-| `id`      | `id` | `id` of the comment to edit | required |
+| Parameter | Type | Description          | Notes    |
+|-----------|------|----------------------|----------|
+| `id`      | `id` | `id` of the product  | required |
+
 ### Deleting a comment
 Deletes a specific comment
   
 `DELETE /api/comments/:id`
-  
+ 
+Path Parameters
 | Parameter | Type | Description                   | Notes    |
 |-----------|------|-------------------------------|----------|
 | `id`      | `id` | `id` of the comment to delete | required |
+
 ### Editing a comment
+Edits the message of a comment
+  
+`PATCH /api/comments/:id`
+  
+Path Parameters
+| Parameter | Type | Description                   | Notes    |
+|-----------|------|-------------------------------|----------|
+| `id`      | `id` | `id` of the comment to delete | required |
 
 
 ## Products
