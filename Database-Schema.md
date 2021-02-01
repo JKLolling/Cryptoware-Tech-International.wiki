@@ -16,7 +16,7 @@ Schema for Postgresql using Sequelize ORM
 
 * Sequelize `belongsToMany` `Products` through `ProductMakers` association 
 * Sequelize `belongsToMany` `Products` through `ProductLikes` association  
-* Sequelize `belongsToMany` `Products` through `Comments` association 
+* Sequelize `hasMany` `Comments` association 
 * Sequelize `belongsToMany` `Comments` through `CommentLikes` association
 
 
@@ -31,7 +31,7 @@ Schema for Postgresql using Sequelize ORM
 | updatedAt   | datetime  | not null              |
 
 * Sequelize `belongsToMany` `Users` through `ProductMakers` association 
-* Sequelize `belongsToMany` `Users` through `Comments` association  
+* Sequelize `hasMany` `Comments` association  
 * Sequelize `belongsToMany` `Users` through `ProductLikes` association
 * Sequelize `hasMany` `ProductPhotos` 
 
