@@ -211,7 +211,7 @@ Returns a [vote object](#vote-object) if successful, returns an error otherwise
 `{
    "id":1,
    "productName": "Lampfire",
-   "description": "It's like uber for lamps!"
+   "description": "Its like uber for lamps!"
 
 }`
 
