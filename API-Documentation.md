@@ -12,8 +12,8 @@ Resources:
 Endpoints for the `Comments` resource: 
 * Adding a comment: `POST /api/products/:id/comments`
 * Retrieving all the comments for  product: `GET /api/products/:id/comments`
-* Deleting a comment: `DELETE /api/comment/:id`
-* Editing a comment: `PATCH /api/comment/:id`
+* Deleting a comment: `DELETE /api/comments/:id`
+* Editing a comment: `PATCH /api/comments/:id`
 
 ## Products
 Endpoints for the `Products` resource
