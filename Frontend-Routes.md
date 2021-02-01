@@ -3,10 +3,10 @@ User facing routes
 ## `/`
   The home page and the landing zone
 
-## `/login`
+## `/users/login`
   Login here
 
-## `/signup`
+## `/users/signup`
   Signup here
 
 ## `/user/:id`
