@@ -21,8 +21,8 @@ Endpoints for the `Products` resource
 
 ## CommentLikes
 Endpoints for the `CommentLikes` resource:
-* Liking a comment: `POST /api/comments/:id/likes
-* Getting the total number of likes from a comment: `GET /api/comments/:id/likes
+* Liking a comment: `POST /api/comments/:id/likes`
+* Getting the total number of likes from a comment: `GET /api/comments/:id/likes`
 
 ## ProductLikes
 Endpoints for the `ProductLikes` resource: 
