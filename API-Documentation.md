@@ -3,11 +3,19 @@ The Cryptoware Tech International API is organized around REST. Our API has pred
 API routes are not user-facing and should only be used by developers.
 
 Resources:
- * Users 
+ * Comments
  * Products
+ * ProductLikes
+ * CommentLikes
 
+## Comments
+Endpoints for the Comments resource: 
+* Adding a comment: `POST /api/comments`
+* Deleting a comment: `DELETE /api/comment/:id`
+* Editing a comment: `PATCH /api/comment/:id`
+
+## Products
+Endpoints for the `Products`
  
-### Adding comments POST-> /api/home/comments 
-### Delete-Update comments POST-> /api/home/update 
 ### Search bar POST-> api/home/search
 ### Liking products POST -> -bouns- api/home/upvote
