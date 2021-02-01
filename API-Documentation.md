@@ -8,7 +8,7 @@ Resources:
  * ProductLikes
  * CommentLikes
 
-(## Comments)
+(##-Comments)
 Endpoints for the `Comments` resource: 
 * Adding a comment: `POST /api/products/:id/comments`
 * Retrieving all the comments for  product: `GET /api/products/:id/comments`
