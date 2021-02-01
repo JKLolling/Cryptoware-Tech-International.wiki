@@ -101,6 +101,7 @@ Path Parameters
 |-----------|------|----------------------------------------|----------|
 | `id`      | `id` | `id` of the product that you will like | required |
 
+Returns a [product object](#product-object) if successful, returns an error otherwise
 
 ### Unliking a Product
 Deletes a like between the current user and the specified product that the user has liked
@@ -112,6 +113,8 @@ Path Parameters
 |-----------|------|------------------------------------------|----------|
 | `id`      | `id` | `id` of the product that you will unlike | required |
 
+Returns a [product object](#product-object) if successful, returns an error otherwise
+
 ### Getting the total number of likes from a product
 Retrieves the number of likes that this product has received
   
@@ -121,6 +124,8 @@ Path Parameters
 | Parameter | Type | Description          | Notes    |
 |-----------|------|----------------------|----------|
 | `id`      | `id` | `id` of the product  | required |
+
+Returns a [vote object](#vote-object) if successful, returns an error otherwise
 
 ## CommentLikes
 Endpoints for the `CommentLikes` resource:
@@ -138,6 +143,8 @@ Path Parameters
 |-----------|------|----------------------------------------|----------|
 | `id`      | `id` | `id` of the comment that you will like | required |
 
+Returns a [comment object](#comment-object) if successful, returns an error otherwise
+
 ### Unliking a Comment
 Deletes a like between the current user and the specified comment that the user has not yet liked
   
@@ -147,6 +154,8 @@ Path Parameters
 | Parameter | Type | Description                              | Notes    |
 |-----------|------|------------------------------------------|----------|
 | `id`      | `id` | `id` of the comment that you will unlike | required |
+
+Returns a [comment object](#comment-object) if successful, returns an error otherwise
 
 ### Getting the total number of likes from a Comment
 Retrieves the total number of likes that the specified comment has
@@ -158,6 +167,7 @@ Path Parameters
 |-----------|------|----------------------|----------|
 | `id`      | `id` | `id` of the comment  | required |
 
+Returns a [vote object](#vote-object) if successful, returns an error otherwise
 
 ## Objects
 
@@ -178,4 +188,9 @@ Path Parameters
 # Success Message
 `{
    "message": "success"
+}`
+
+# Vote Object 
+`{
+   "numLikes": 12
 }`
