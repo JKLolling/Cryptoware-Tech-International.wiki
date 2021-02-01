@@ -15,16 +15,47 @@ Endpoints for the `Comments` resource:
 * Deleting a comment: `DELETE /api/comments/:id`
 * Editing a comment: `PATCH /api/comments/:id`
 
+### Adding a Comment
+Adds a comment to a product 
+   
+`POST /api/products/:id/comments`  
+  
+Body Parameters
+| Parameter   | Type               | Description                                 | Notes    |
+|-------------|--------------------|---------------------------------------------|----------|
+| `body`      | non-empty `string` | message `body` of the comment being created | required |
+
+### Retrieving all the comments for a product
+Retrieves all the comments for a specific product  
+  
+`GET /api/products/:id/comments`
+  
+Path Parameters
+
+| Parameter | Type | Description                 | Notes    |
+|-----------|------|-----------------------------|----------|
+| `id`      | `id` | `id` of the comment to edit | required |
+### Deleting a comment
+Deletes a specific comment
+  
+`DELETE /api/comments/:id`
+  
+| Parameter | Type | Description                   | Notes    |
+|-----------|------|-------------------------------|----------|
+| `id`      | `id` | `id` of the comment to delete | required |
+### Editing a comment
+
+
 ## Products
 Endpoints for the `Products` resource
 * Searching for a product: `GET /api/products/:keyword`
-
-## CommentLikes
-Endpoints for the `CommentLikes` resource:
-* Liking a comment: `POST /api/comments/:id/likes`
-* Getting the total number of likes from a comment: `GET /api/comments/:id/likes`
 
 ## ProductLikes
 Endpoints for the `ProductLikes` resource: 
 * Liking a product: `POST /api/products/:id/likes`
 * Getting the total number of likes from a product: `GET /api/products/:id/likes`
+
+## CommentLikes
+Endpoints for the `CommentLikes` resource:
+* Liking a comment: `POST /api/comments/:id/likes`
+* Getting the total number of likes from a comment: `GET /api/comments/:id/likes`
