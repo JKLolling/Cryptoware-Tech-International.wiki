@@ -9,13 +9,22 @@ Resources:
  * CommentLikes
 
 ## Comments
-Endpoints for the Comments resource: 
-* Adding a comment: `POST /api/comments`
+Endpoints for the `Comments` resource: 
+* Adding a comment: `POST /api/products/:id/comments`
+* Retrieving all the comments for  product: `GET /api/products/:id/comments`
 * Deleting a comment: `DELETE /api/comment/:id`
 * Editing a comment: `PATCH /api/comment/:id`
 
 ## Products
-Endpoints for the `Products`
- 
-### Search bar POST-> api/home/search
-### Liking products POST -> -bouns- api/home/upvote
+Endpoints for the `Products` resource
+* Searching for a product: `GET /api/products/:keyword`
+
+## CommentLikes
+Endpoints for the `CommentLikes` resource:
+* Liking a comment: `POST /api/comments/:id/likes
+* Getting the total number of likes from a comment: `GET /api/comments/:id/likes
+
+## ProductLikes
+Endpoints for the `ProductLikes` resource: 
+* Liking a product: `POST /api/products/:id/likes`
+* Getting the total number of likes from a product: `GET /api/products/:id/likes`
