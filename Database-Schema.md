@@ -27,6 +27,7 @@ Schema for Postgresql using Sequelize ORM
 | id          | integer   | primary key, not null |
 | productName | varchar   | not null              |
 | description | text      |                       |
+| defaultImg  | url       | not null              |
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
 
