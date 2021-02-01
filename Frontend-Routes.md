@@ -9,7 +9,7 @@ User facing routes
 ## `/users/signup`
   Signup here
 
-## `/user/:id`
+## `/users/:id`
   The user's profile
 
 ## `/products/:id`
