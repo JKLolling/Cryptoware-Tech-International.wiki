@@ -23,15 +23,15 @@
   * When I am on the / route
     * Then there will be a nav bar at the top with a button for signing up and a button for logging in
    * When I click on the login button
-       * Then a form will pop up asking the user to enter their email and password
-    * When I enter the wrong email  
-      * Then I get an error message 'Invalid Login'
-    * When I enter the wrong password
-      * Then I get an error message 'Invalid Login'
-    * When I enter the right password and email
-     * Then I am redirected to /home
-    * When I try to post a comment on a product
       * Then a form will pop up asking the user to enter their email and password
+    * When I enter the wrong email  
+       * Then I get an error message 'Invalid Login'
+    * When I enter the wrong password
+       * Then I get an error message 'Invalid Login'
+    * When I enter the right password and email
+       * Then I am redirected to /home
+    * When I try to post a comment on a product
+       * Then a form will pop up asking the user to enter their email and password
    2 Given that I am a logged-in user
     * When I refresh any page I will stay logged in
 
