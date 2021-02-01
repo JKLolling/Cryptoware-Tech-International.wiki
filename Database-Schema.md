@@ -12,6 +12,12 @@ Schema for Postgresql using Sequelize ORM
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
 
+* Sequelize `belongsToMany` `Products` through `ProductMakers` association 
+* Sequelize `belongsToMany` `Products` through `ProductLikes` association  
+* Sequelize `belongsToMany` `Products` through `Comments` association 
+* Sequelize `belongsToMany` `Comments` through `CommentLikes` association
+
+
 ## Products
 
 | column name | data type | details               |
@@ -21,6 +27,11 @@ Schema for Postgresql using Sequelize ORM
 | description | text      |                       |
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
+
+* Sequelize `belongsToMany` `Users` through `ProductMakers` association 
+* Sequelize `belongsToMany` `Users` through `Comments` association  
+* Sequelize `belongsToMany` `Users` through `ProductLikes` association
+* Sequelize `hasMany` `ProductPhotos` 
 
 ## ProductPhotos
 
@@ -32,6 +43,9 @@ Schema for Postgresql using Sequelize ORM
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
 
+* `productId` references `Products` table
+* Sequelize `belongsTo` `Products` association 
+
 ## ProductMakers
 
 | column name | data type | details               |
@@ -41,6 +55,11 @@ Schema for Postgresql using Sequelize ORM
 | userId      | integer   | not null              |
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
+
+* `productId` references `Products` table
+* `userId` references `Users` table
+* Sequelize `belongsTo` `Products` association 
+* Sequelize `belongsTo` `Users` association 
 
 ## Comments
 
@@ -53,6 +72,12 @@ Schema for Postgresql using Sequelize ORM
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
 
+* `productId` references `Products` table
+* `userId` references `Users` table
+* Sequelize `belongsTo` `Products` association 
+* Sequelize `belongsTo` `Users` association 
+* Sequelize `belongsToMany` `Users` through `CommentLikes` association 
+
 ## CommentLikes
 
 | column name | data type | details               |
@@ -63,6 +88,11 @@ Schema for Postgresql using Sequelize ORM
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
 
+* `commentId` references `Comments` table
+* `userId` references `Users` table
+* Sequelize `belongsTo` `Comments` association 
+* Sequelize `belongsTo` `Users` association 
+
 ## ProductLikes
 
 | column name | data type | details               |
@@ -72,3 +102,8 @@ Schema for Postgresql using Sequelize ORM
 | userId      | integer   | not null              |
 | createdAt   | datetime  | not null              |
 | updatedAt   | datetime  | not null              |
+
+* `productId` references `Products` table
+* `userId` references `Users` table
+* Sequelize `belongsTo` `Products` association 
+* Sequelize `belongsTo` `Users` association 
