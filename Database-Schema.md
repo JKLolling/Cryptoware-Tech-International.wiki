@@ -1,6 +1,6 @@
 Schema for Postgresql using Sequelize ORM
 
-![alt text](https://github.com/jklolling/Cryptoware-Tech-International/main/Schema.pdf)
+![alt text](hhttps://github.com/JKLolling/Cryptoware-Tech-International/blob/main/Schema.pdf)
 
 ## Users
 
