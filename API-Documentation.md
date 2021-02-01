@@ -4,9 +4,9 @@ API routes are not user-facing and should only be used by developers.
 
 Resources:
  * [Comments](#comments)
- * Products
- * ProductLikes
- * CommentLikes
+ * [Products](#products)
+ * [ProductLikes](#productlikes)
+ * [CommentLikes](#commentlikes)
 
 ## Comments
 Endpoints for the `Comments` resource: 
