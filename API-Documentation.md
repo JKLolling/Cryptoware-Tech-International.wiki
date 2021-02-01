@@ -3,7 +3,7 @@ The Cryptoware Tech International API is organized around REST. Our API has pred
 API routes are not user-facing and should only be used by developers.
 
 Resources:
- * (Comments)
+ * [Comments](##comments)
  * Products
  * ProductLikes
  * CommentLikes
