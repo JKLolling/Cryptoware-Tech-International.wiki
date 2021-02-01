@@ -8,12 +8,16 @@ Resources:
  * [ProductLikes](#productlikes)
  * [CommentLikes](#commentlikes)
 
+---
+
 ## Comments
 Endpoints for the `Comments` resource: 
 * Adding a comment: `POST /api/products/:id/comments`
 * Retrieving all the comments for  product: `GET /api/products/:id/comments`
 * Deleting a comment: `DELETE /api/comments/:id`
 * Editing a comment: `PATCH /api/comments/:id`
+
+---
 
 ### Adding a Comment
 Adds a comment to a product 
@@ -32,6 +36,8 @@ Body Parameters
 
 Returns a [comment object](#comment-object) if successful, returns an error otherwise
 
+---
+
 ### Retrieving all the comments for a product
 Retrieves all the comments for a specific product  
   
@@ -45,6 +51,8 @@ Path Parameters
 
 Returns an array of [comment object](#comment-object)s if successful, returns an error otherwise
 
+---
+
 ### Deleting a comment
 Deletes a specific comment
   
@@ -56,6 +64,8 @@ Path Parameters
 | `id`      | `id` | `id` of the comment to delete | required |
 
 Returns a [success object](#success-object) if successful, returns an error otherwise
+
+---
 
 ### Editing a comment
 Edits the message of a comment
@@ -74,6 +84,8 @@ Body Parameters
 
 Returns a [comment object](#comment-object) if successful, returns an error otherwise
 
+---
+
 ## Products
 Endpoints for the `Products` resource
 * Searching for a product: `GET /api/products/:keyword`
@@ -85,11 +97,15 @@ Path Parameters
 
 Returns an array of [product object](#product-object)s if successful, returns an error otherwise
 
+---
+
 ## ProductLikes
 Endpoints for the `ProductLikes` resource: 
 * Liking a product: `POST /api/products/:id/likes`
 * Unliking a product: `DELETE /api/products/:id/likes`
 * Getting the total number of likes from a product: `GET /api/products/:id/likes`
+
+---
 
 ### Liking a Product
 Creates a like between the current user and the specified product that the user has not yet liked
@@ -103,6 +119,8 @@ Path Parameters
 
 Returns a [product object](#product-object) if successful, returns an error otherwise
 
+---
+
 ### Unliking a Product
 Deletes a like between the current user and the specified product that the user has liked
   
@@ -114,6 +132,8 @@ Path Parameters
 | `id`      | `id` | `id` of the product that you will unlike | required |
 
 Returns a [product object](#product-object) if successful, returns an error otherwise
+
+---
 
 ### Getting the total number of likes from a product
 Retrieves the number of likes that this product has received
@@ -127,11 +147,15 @@ Path Parameters
 
 Returns a [vote object](#vote-object) if successful, returns an error otherwise
 
+---
+
 ## CommentLikes
 Endpoints for the `CommentLikes` resource:
 * Liking a comment: `POST /api/comments/:id/likes`
 * Unliking a comment: `DELETE /api/comments/:id/likes`
 * Getting the total number of likes from a comment: `GET /api/comments/:id/likes`
+
+---
 
 ### Liking a Comment
 Creates a like between the current user and the specified product that the user has not yet liked
@@ -145,6 +169,8 @@ Path Parameters
 
 Returns a [comment object](#comment-object) if successful, returns an error otherwise
 
+---
+
 ### Unliking a Comment
 Deletes a like between the current user and the specified comment that the user has not yet liked
   
@@ -157,6 +183,8 @@ Path Parameters
 
 Returns a [comment object](#comment-object) if successful, returns an error otherwise
 
+---
+
 ### Getting the total number of likes from a Comment
 Retrieves the total number of likes that the specified comment has
   
@@ -168,6 +196,8 @@ Path Parameters
 | `id`      | `id` | `id` of the comment  | required |
 
 Returns a [vote object](#vote-object) if successful, returns an error otherwise
+
+---
 
 ## Objects
 
