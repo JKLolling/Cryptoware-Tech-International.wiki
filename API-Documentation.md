@@ -30,6 +30,8 @@ Body Parameters
 |-------------|--------------------|---------------------------------------------|----------|
 | `body`      | non-empty `string` | message `body` of the comment being created | required |
 
+Returns a [comment object](#comment-object) if successful, returns an error otherwise
+
 ### Retrieving all the comments for a product
 Retrieves all the comments for a specific product  
   
@@ -41,6 +43,8 @@ Path Parameters
 |-----------|------|----------------------|----------|
 | `id`      | `id` | `id` of the product  | required |
 
+Returns an array of [comment object](#comment-object)s if successful, returns an error otherwise
+
 ### Deleting a comment
 Deletes a specific comment
   
@@ -51,6 +55,8 @@ Path Parameters
 |-----------|------|-------------------------------|----------|
 | `id`      | `id` | `id` of the comment to delete | required |
 
+Returns a [success object](#success-object) if successful, returns an error otherwise
+
 ### Editing a comment
 Edits the message of a comment
   
@@ -60,13 +66,13 @@ Path Parameters
 | Parameter | Type | Description                   | Notes    |
 |-----------|------|-------------------------------|----------|
 | `id`      | `id` | `id` of the comment to delete | required |
-
   
 Body Parameters
 | Parameter   | Type               | Description                                 | Notes    |
 |-------------|--------------------|---------------------------------------------|----------|
 | `body`      | non-empty `string` | message `body` of the comment being created | required |
 
+Returns a [comment object](#comment-object) if successful, returns an error otherwise
 
 ## Products
 Endpoints for the `Products` resource
@@ -76,6 +82,8 @@ Path Parameters
 | Parameter | Type      | Description                                                     | Notes    |
 |-----------|-----------|-----------------------------------------------------------------|----------|
 | `keyword` | `keyword` | `keyword` that must appear in the product you are searching for | required |
+
+Returns an array of [product object](#product-object)s if successful, returns an error otherwise
 
 ## ProductLikes
 Endpoints for the `ProductLikes` resource: 
@@ -149,3 +157,25 @@ Path Parameters
 | Parameter | Type | Description          | Notes    |
 |-----------|------|----------------------|----------|
 | `id`      | `id` | `id` of the comment  | required |
+
+
+## Objects
+
+# Comment Object
+`{
+   "id":1,
+   "comment": "this api documentation rocks!"
+}`
+
+# Product Object
+`{
+   "id":1,
+   "productName": "Lampfire",
+   "description": "It's like uber for lamps!"
+
+}`
+
+# Success Message
+`{
+   "message": "success"
+}`
