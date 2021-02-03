@@ -10,6 +10,7 @@ Schema for Postgresql using Sequelize ORM
 | fullName       | varchar   | not null              |
 | picture        | url       |                       |
 | email          | email     | unique, not null      |
+| biography      | text      |                       |
 | hashedPassword | varchar   | not null              |
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
